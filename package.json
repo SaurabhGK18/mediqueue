@@ -1,0 +1,19 @@
+{
+  "name": "mediqueu-fullstack",
+  "version": "1.0.0",
+  "description": "MediQueue Hospital Queue Management System",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd mediqueu-project && npm start",
+    "dev:frontend": "cd mediqueu-design && npm run dev",
+    "install:all": "npm install && cd mediqueu-project && npm install && cd ../mediqueu-design && npm install",
+    "build": "cd mediqueu-design && npm run build",
+    "start": "cd mediqueu-project && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["hospital", "queue", "management", "react", "nodejs"],
+  "author": "MediQueue Team",
+  "license": "MIT"
+}
